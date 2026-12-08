@@ -19,4 +19,6 @@
 node server.j
 ```
 Запустити клієнт у другому терміналі:
+```bash
 node client.js
+```
